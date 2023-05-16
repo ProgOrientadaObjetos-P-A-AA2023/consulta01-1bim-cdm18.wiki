@@ -13,8 +13,10 @@ Todas las funciones definidas dentro de una clase deberán tener por lo menos un
 
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-cdm18/assets/115649470/d908c8bc-0d92-4de0-b2fc-ccde8eb9678b)
 
+
 Una clase también puede contener variables, a las que se conoce con el nombre de atributos. En primer lugar, se define el método Ejecutor ya mencionado que, al igual que el resto, debe llevar por primer argumento a self. Dentro de él al crear una variable, para que no se pierda una vez finalizada la función y pueda ser accedida desde otros métodos de la clase (incluso por fuera), es definida como _self.nombre_. Haciendo practicamente lo siguiente:
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-cdm18/assets/115649470/dd6e5165-6e69-4c30-ae9b-45c40f177cc3)
+
 
 Para crear atributos definimos un método especial llamado __init__(), que es invocado por Python automáticamente siempre que se crea una instancia de la clase (conocido también como constructor o inicializador/ejecutor).
 
